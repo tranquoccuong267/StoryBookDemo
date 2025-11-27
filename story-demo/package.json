@@ -10,7 +10,7 @@
     "notes": "^0.0.4",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "storybook": "^5.3.17",
     "styled-components": "^5.0.1"
   },
